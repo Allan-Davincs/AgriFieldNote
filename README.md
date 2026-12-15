@@ -2,6 +2,29 @@
 
 A small Next.js and TypeScript agricultural inventory app. Farmers register with their full name, email address, phone number, and password. Supabase provides authentication and the PostgreSQL database.
 
+## Project presentation
+
+### 1. Title
+**Fieldnote: Agricultural Market Inventory Management System**
+
+### 2. Problem
+Farmers may find it difficult to keep product, quantity, and stock information organized. Recording inventory in separate places can make it harder to know what is available and which products need restocking.
+
+### 3. Objectives
+- **Login page:** allow registered farmers to securely sign in.
+- **User management:** create accounts and keep each farmer's inventory private.
+- **Registration form:** collect a farmer's full name, email, phone number, and password.
+- **Product form:** record product name, category, quantity, unit, cost, and low-stock threshold.
+- **Product list:** view and remove products, and see stock summaries on the dashboard.
+
+### 4. Technologies
+- **Next.js and TypeScript** — application pages and server-side functionality.
+- **Node.js** — JavaScript runtime used to run the application.
+- **PostgreSQL (Supabase)** — database and account-specific product storage.
+- **Tailwind CSS** — responsive page styling.
+
+*Note: Spring Boot is not part of this implementation; the application is built with Next.js.*
+
 ## Run locally
 
 1. Install Node.js 20.9 or newer.
