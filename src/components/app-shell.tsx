@@ -194,37 +194,9 @@ export function AppShell({
           </div>
         )}
 
-        <main className="mx-auto max-w-[1180px] px-5 pb-28 pt-8 sm:px-8 sm:pb-10 sm:pt-10 md:pb-10">
+        <main className="mx-auto max-w-[1180px] px-5 pb-8 pt-8 sm:px-8 sm:pb-10 sm:pt-10">
           {children}
         </main>
-
-        <nav
-          aria-label="Mobile bottom navigation"
-          className="fixed inset-x-0 bottom-0 z-[40] grid h-[calc(64px+env(safe-area-inset-bottom))] grid-cols-2 border-t border-[#dde2d6] bg-[#fbfbf7]/95 px-3 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm md:hidden"
-        >
-          {links.map(({ href, label, key, icon: Icon }) => {
-            const selected = active === key;
-            return (
-              <Link
-                key={href}
-                href={href}
-                aria-current={selected ? "page" : undefined}
-                className={`flex min-h-16 flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors ${
-                  selected ? "text-[#244a35]" : "text-[#7d8377]"
-                }`}
-              >
-                <span
-                  className={`grid size-9 place-items-center rounded-full ${
-                    selected ? "bg-[#e9ede4]" : ""
-                  }`}
-                >
-                  <Icon size={19} strokeWidth={1.8} />
-                </span>
-                {label}
-              </Link>
-            );
-          })}
-        </nav>
       </div>
     </div>
   );
